@@ -1,0 +1,6 @@
+{
+  "name": "Beerta Khudaarta",
+  "description": "Suuq casri ah oo loogu talagalay iibka khudaarta iyo dalagga cusub ee beeraha, oo leh doorasho tayo, damaanad-qaad cusub, iyo gaarsiin degdeg ah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
